@@ -1,0 +1,13 @@
+# Core
+torch>=2.2
+pandas>=2.0
+numpy>=1.24
+duckdb>=0.10
+pyarrow>=14.0
+scikit-learn>=1.3
+scipy>=1.11
+matplotlib>=3.7
+
+# Optional: real ANN retrieval instead of the brute-force matvec in serve.py.
+# Only needed once the catalogue passes ~1e6 tracks.
+# faiss-cpu>=1.7
